@@ -1,8 +1,5 @@
 # NovaCloud Service (Desktop Edition)
 
-<p align="center">
-  <img src="screenshots/preview-main.png" alt="NovaCloud Service Preview" width="800">
-</p>
 
 **[Русский](#русский) | [English](#english)**
 
