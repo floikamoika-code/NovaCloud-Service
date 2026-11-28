@@ -1,0 +1,1 @@
+const {app,BrowserWindow}=require("electron");app.whenReady().then(function(){const w=new BrowserWindow({autoHideMenuBar:true});w.maximize();w.loadFile("index.html");});

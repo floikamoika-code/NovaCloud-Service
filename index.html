@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaCloud Service</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&family=JetBrains+Mono:wght@400;700&family=Playfair+Display:wght@700&family=Rubik:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; font-family: 'Rubik', sans-serif; background: #090d16; }
+    .matrix-bg { background-color: #020617; background-image: radial-gradient(rgba(16, 185, 129, 0.18) 1px, transparent 0); background-size: 20px 20px; }
+    .win95-box { background: #c0c0c0; color: #000; border-top: 2px solid #fff; border-left: 2px solid #fff; border-right: 2px solid #404040; border-bottom: 2px solid #404040; font-family: 'JetBrains Mono', monospace; }
+    .win95-header { background: linear-gradient(90deg, #000080, #1084d0); color: #fff; padding: 4px 8px; font-weight: bold; display: flex; justify-content: space-between; align-items: center; }
+    .win95-btn { background: #c0c0c0; color: #000; border-top: 2px solid #fff; border-left: 2px solid #fff; border-right: 2px solid #404040; border-bottom: 2px solid #404040; padding: 4px 14px; font-weight: bold; cursor: pointer; }
+  </style>
+<style>html,body{margin:0!important;padding:0!important;width:100%!important;overflow-x:hidden!important;}body>div,main,.container,.wrapper,[class*="container"],[class*="wrap"]{max-width:100%!important;width:100%!important;margin-left:0!important;margin-right:0!important;box-sizing:border-box!important;}</style></head>
+<body class="min-h-screen flex justify-center">
+  <div class="w-full max-w-5xl min-h-screen  shadow-2xl border overflow-hidden transition-all duration-300 flex flex-col bg-slate-900 text-slate-100 border-slate-800">
+    
+          <div onclick="selectBlock('blk_rwn7mox')" class=" ">
+            
+            
+            <nav class="px-6 py-4 border-b border-slate-800 flex flex-wrap items-center justify-between gap-4">
+              <div class="text-lg font-black tracking-tight">NovaCloud Service</div>
+              <div class="flex flex-wrap items-center gap-5 text-sm font-medium text-slate-400">
+                <span class="hover:opacity-100 cursor-pointer">Возможности</span><span class="hover:opacity-100 cursor-pointer">Тарифы</span><span class="hover:opacity-100 cursor-pointer">Отзывы NovaCloud</span><span class="hover:opacity-100 cursor-pointer">Контакты</span>
+              </div>
+              <button onclick="event.stopPropagation(); showToast('Нажата кнопка: Начать бесплатно')" class="px-4 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold transition">
+                Начать бесплатно
+              </button>
+            </nav>
+          
+          </div>
+        
+          <div onclick="selectBlock('blk_zg3bz1p')" class=" ">
+            
+            
+            <section class="px-6 py-14 sm:py-20 text-center bg-gradient-to-br from-indigo-900 via-slate-900 to-purple-950 text-white">
+              <div class="max-w-3xl mx-auto space-y-5">
+                <span class="inline-block px-3 py-1 rounded-full text-xs font-extrabold tracking-wider uppercase bg-white/15 backdrop-blur-sm border border-white/20">РЕЛИЗ 2026</span>
+                <h1 class="text-3xl sm:text-5xl font-black leading-tight tracking-tight">Автоматизируйте рутину бизнеса за 5 минут в день</h1>
+                <p class="text-base sm:text-lg opacity-85 max-w-2xl mx-auto leading-relaxed">Единая платформа для аналитики, управления командой и мгновенного запуска проектов без единой строчки кода!</p>
+                <div class="pt-3">
+                  <button onclick="event.stopPropagation(); showToast('Отклик зафиксирован!')" class="px-7 py-3.5 rounded-xl bg-white text-slate-950 hover:scale-105 active:scale-95 font-extrabold text-sm sm:text-base shadow-xl transition">
+                    Попробовать 11 дней бесплатно
+                  </button>
+                </div>
+              </div>
+            </section>
+          
+          </div>
+        
+          <div onclick="selectBlock('blk_nap70k8')" class=" ">
+            
+            
+            <section class="px-6 py-12">
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-center mb-8">Почему выбирают нас</h2>
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                <div class="p-6 rounded-2xl border bg-slate-800/70 border-slate-700/80 text-slate-100">
+                  <div class="text-2xl mb-3">⚡</div>
+                  <h3 class="text-lg font-bold mb-2">Мгновенный старт</h3>
+                  <p class="text-sm text-slate-400 leading-relaxed">Интеграция с вашими сервисами запросто, без настройки серверов</p>
+                </div>
+                <div class="p-6 rounded-2xl border bg-slate-800/70 border-slate-700/80 text-slate-100">
+                  <div class="text-2xl mb-3">🎯</div>
+                  <h3 class="text-lg font-bold mb-2">Умная аналитика</h3>
+                  <p class="text-sm text-slate-400 leading-relaxed">Наглядные отчёты в реальном времени с прогнозированием роста (Бета)</p>
+                </div>
+                <div class="p-6 rounded-2xl border bg-slate-800/70 border-slate-700/80 text-slate-100">
+                  <div class="text-2xl mb-3">🛡️</div>
+                  <h3 class="text-lg font-bold mb-2">Защита данных</h3>
+                  <p class="text-sm text-slate-400 leading-relaxed">Автоматическое резервное копирование и шифрование данных</p>
+                </div>
+              </div>
+            </section>
+          
+          </div>
+        
+          <div onclick="selectBlock('blk_0lqchpy')" class=" ">
+            
+            
+            <section class="px-6 py-12">
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-center mb-8">Прозрачные тарифы</h2>
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                <div class="p-6 rounded-2xl border bg-slate-800/70 border-slate-700/80 text-slate-100 flex flex-col justify-between">
+                  <div>
+                    <div class="text-sm font-bold uppercase opacity-70">Старт</div>
+                    <div class="text-3xl font-black my-3">Бесплатно</div>
+                    <p class="text-sm text-slate-400">До 4 проектов и базовые отчёты</p>
+                  </div>
+                  <button onclick="event.stopPropagation(); showToast('Выбран тариф: Старт')" class="mt-6 w-full py-2.5 rounded-xl bg-slate-700 hover:bg-slate-600 text-white text-xs font-bold">Выбрать</button>
+                </div>
+                <div class="p-6 rounded-2xl border-2 border-indigo-500 bg-slate-800/70 border-slate-700/80 text-slate-100 flex flex-col justify-between relative shadow-xl">
+                  <span class="absolute -top-3 right-4 bg-indigo-600 text-white text-[10px] font-extrabold px-2.5 py-0.5 rounded-full uppercase">Популярный</span>
+                  <div>
+                    <div class="text-sm font-bold uppercase text-indigo-400">Бизнес Про</div>
+                    <div class="text-3xl font-black my-3">2 490 ₽/мес</div>
+                    <p class="text-sm text-slate-400">Безлимит проектов и ИИ-помощник навсегда</p>
+                  </div>
+                  <button onclick="event.stopPropagation(); launchConfetti(); showToast('Выбран тариф: Бизнес Про')" class="mt-6 w-full py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold">Выбрать</button>
+                </div>
+                <div class="p-6 rounded-2xl border bg-slate-800/70 border-slate-700/80 text-slate-100 flex flex-col justify-between">
+                  <div>
+                    <div class="text-sm font-bold uppercase opacity-70">Ультра</div>
+                    <div class="text-3xl font-black my-3">9 900 ₽/год</div>
+                    <p class="text-sm text-slate-400">Выделенный сервер и поддержка 24/7</p>
+                  </div>
+                  <button onclick="event.stopPropagation(); showToast('Выбран тариф: Ультра')" class="mt-6 w-full py-2.5 rounded-xl bg-slate-700 hover:bg-slate-600 text-white text-xs font-bold">Выбрать</button>
+                </div>
+              </div>
+            </section>
+          
+          </div>
+        
+          <div onclick="selectBlock('blk_6weldez')" class=" ">
+            
+            
+            <footer class="px-6 py-8 border-t border-slate-800 mt-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+              <div class="font-extrabold text-sm">NovaCloud AI</div>
+              <div>© 2026 NovaCloud Technologies. Все права защищены.</div>
+            </footer>
+          
+          </div>
+        
+  </div>
+  <script>
+    function showToast(msg) {
+      const d = document.createElement('div');
+      d.textContent = msg;
+      Object.assign(d.style, {
+        position: 'fixed', bottom: '20px', right: '20px', background: '#1e293b',
+        color: '#fff', padding: '12px 18px', borderRadius: '10px', zIndex: 9999,
+        boxShadow: '0 10px 25px rgba(0,0,0,0.4)', fontFamily: 'sans-serif', fontSize: '14px'
+      });
+      document.body.appendChild(d);
+      setTimeout(() => d.remove(), 3000);
+    }
+    function dodgeButton(btn) {
+      const x = (Math.random() - 0.5) * 180;
+      const y = (Math.random() - 0.5) * 90;
+      btn.style.transform = 'translate(' + x + 'px, ' + y + 'px)';
+    }
+    function launchConfetti() { showToast('🎉 Ура! Поздравляем!'); }
+    function runTerminalAnim(id) { showToast('💻 Сканирование завершено на 100%!'); }
+    function spinWheel(id) {
+      const el = document.getElementById('wheel-res-' + id);
+      if (el) el.textContent = '✨ Тебе сегодня точно повезёт!';
+    }
+  </script>
+</body>
+</html>
