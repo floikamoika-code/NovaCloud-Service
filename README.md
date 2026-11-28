@@ -24,9 +24,6 @@
 
 ### Скриншоты
 
-| Главный экран | Возможности и тарифы |
-| :---: | :---: |
-| ![Главный экран](screenshots/preview-main.png) | ![Тарифы](screenshots/preview-pricing.png) |
 
 ### Установка (Windows 10 / 11 x64)
 1. Перейдите в раздел **[Releases](../../releases)** справа.
@@ -48,12 +45,6 @@
 * **Smart Analytics:** preview section for real-time reports and growth forecasting (Beta).
 * **Data Protection:** visual mockup of backup and encryption features.
 * **Native Desktop Experience:** dedicated Windows client with full-screen support.
-
-### Screenshots
-
-| Main Screen | Features & Pricing |
-| :---: | :---: |
-| ![Main Screen](screenshots/preview-main.png) | ![Pricing](screenshots/preview-pricing.png) |
 
 ### Installation (Windows 10 / 11 x64)
 1. Go to the **[Releases](../../releases)** section on the right.
